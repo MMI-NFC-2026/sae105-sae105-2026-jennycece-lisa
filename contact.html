@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact — Marque-Page</title>
+    <meta name="description" content="Écrivez à la librairie Marque-Page pour réserver une rencontre, commander un livre ou rejoindre un club de lecture.">
+
+    <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+    <link rel="preload" href="assets/fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/script.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="index.html">
+        <img src="assets/icons/logo.svg" alt="" width="24" height="24">
+        Marque-Page
+      </a>
+
+      <button class="bouton-icone" type="button" popovertarget="menu">
+        <img src="assets/icons/menu.svg" alt="Menu" width="24" height="24">
+      </button>
+
+      <nav class="menu" id="menu" popover aria-label="Menu principal">
+        <div class="menu__haut">
+          <a class="logo" href="index.html">
+            <img src="assets/icons/logo-clair.svg" alt="" width="24" height="24">
+            Marque-Page
+          </a>
+          <button class="bouton-icone" type="button" popovertarget="menu" popovertargetaction="hide" autofocus>
+            <img src="assets/icons/fermer-clair.svg" alt="Fermer le menu" width="24" height="24">
+          </button>
+        </div>
+        <ul class="menu__liste">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="rencontres.html">Les rencontres</a></li>
+          <li><a href="la-librairie.html">La librairie</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="contenu">
+        <nav class="fil-ariane" aria-label="Fil d’Ariane">
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="bloc">
+          <h1>Contact</h1>
+          <p class="ligne">
+            <a class="btn" href="rencontres.html">
+              Voir les rencontres
+              <img src="assets/icons/fleche-clair.svg" alt="" width="24" height="24">
+            </a>
+          </p>
+          <p class="chapo">Un livre à commander, une rencontre à réserver, une idée de club ? Écrivez-nous, ou passez nous voir : le café est toujours chaud.</p>
+        </div>
+
+        <form class="formulaire" action="#" method="post">
+          <p class="champ">
+            <label for="nom">Nom</label>
+            <input id="nom" name="nom" type="text" autocomplete="name" required>
+          </p>
+          <p class="champ">
+            <label for="courriel">Courriel</label>
+            <input id="courriel" name="courriel" type="email" autocomplete="email" aria-describedby="courriel-aide" required>
+            <p class="aide" id="courriel-aide">Pour vous répondre — jamais transmis.</p>
+          </p>
+          <p class="champ">
+            <label for="telephone">Téléphone (facultatif)</label>
+            <input id="telephone" name="telephone" type="tel" autocomplete="tel">
+          </p>
+          <p class="champ">
+            <label for="objet">Objet</label>
+            <select id="objet" name="objet">
+              <option>Réserver une rencontre</option>
+              <option>Commander un livre</option>
+              <option>Club de lecture</option>
+              <option>Autre</option>
+            </select>
+          </p>
+          <p class="champ">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </p>
+          <p class="consentement">
+            <input id="consentement" name="consentement" type="checkbox" required>
+            <label for="consentement">J’accepte que mes données servent uniquement à traiter ma demande.</label>
+          </p>
+          <p class="ligne">
+            <button class="btn" type="submit">
+              Envoyer le message
+              <img src="assets/icons/fleche-clair.svg" alt="" width="24" height="24">
+            </button>
+          </p>
+        </form>
+
+        <section class="bloc">
+          <h2>Nous trouver</h2>
+          <ul class="coordonnees">
+            <li><img src="assets/icons/lieu.svg" alt="Adresse :" width="16" height="16"> 21 rue des Tilleuls, 25200 Montbéliard</li>
+            <li><img src="assets/icons/horloge.svg" alt="Horaires :" width="16" height="16"> du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</li>
+            <li><img src="assets/icons/courriel.svg" alt="Courriel :" width="16" height="16"> <a href="mailto:lire@librairie-marquepage.fr">lire@librairie-marquepage.fr</a></li>
+            <li><img src="assets/icons/telephone.svg" alt="Téléphone :" width="16" height="16"> <a href="tel:+33353010088">03 53 01 00 88</a></li>
+          </ul>
+          <div class="photo">
+            <img src="assets/img/plan-acces.svg" alt="Plan d’accès : Marque-Page est au 21 rue des Tilleuls, à côté du square, dans le centre-ville de Montbéliard" width="640" height="410" loading="lazy">
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <a class="logo" href="index.html">
+        <img src="assets/icons/logo-clair.svg" alt="" width="24" height="24">
+        Marque-Page
+      </a>
+      <div class="site-footer__adresse">
+        <p><strong>Librairie indépendante et café</strong></p>
+        <p>21 rue des Tilleuls, 25200 Montbéliard</p>
+        <p>du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
+      </div>
+      <ul class="site-footer__contact">
+        <li>
+          <img src="assets/icons/courriel-clair.svg" alt="Courriel :" width="20" height="20">
+          <a href="mailto:lire@librairie-marquepage.fr">lire@librairie-marquepage.fr</a>
+        </li>
+        <li>
+          <img src="assets/icons/telephone-clair.svg" alt="Téléphone :" width="20" height="20">
+          <a href="tel:+33353010088">03 53 01 00 88</a>
+        </li>
+      </ul>
+      <nav aria-label="Liens du pied de page">
+        <ul class="site-footer__liens">
+          <li><a href="rencontres.html">Les rencontres</a></li>
+          <li><a href="la-librairie.html">La librairie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+      <p class="site-footer__copyright"><small>© 2027 Marque-Page</small></p>
+    </footer>
+  </body>
+</html>

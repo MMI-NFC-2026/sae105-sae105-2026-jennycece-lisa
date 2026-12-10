@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>La librairie — Marque-Page</title>
+    <meta name="description" content="Marque-Page a ouvert en 2018 dans une ancienne mercerie de Montbéliard : trois libraires, 12 000 livres et un café.">
+
+    <link rel="icon" href="medias/icons/logo.svg" type="image/svg+xml">
+    <link rel="preload" href="medias/fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/script.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="index.html">
+        <img src="medias/icons/logo.svg" alt="" width="24" height="24">
+        Marque-Page
+      </a>
+
+      <button class="bouton-icone" type="button" popovertarget="menu">
+        <img src="medias/icons/menu.svg" alt="Menu" width="24" height="24">
+      </button>
+
+      <nav class="menu" id="menu" popover aria-label="Menu principal">
+        <div class="menu__haut">
+          <a class="logo" href="index.html">
+            <img src="medias/icons/logo-clair.svg" alt="" width="24" height="24">
+            Marque-Page
+          </a>
+          <button class="bouton-icone" type="button" popovertarget="menu" popovertargetaction="hide" autofocus>
+            <img src="medias/icons/fermer-clair.svg" alt="Fermer le menu" width="24" height="24">
+          </button>
+        </div>
+        <ul class="menu__liste">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="rencontres.html">Les rencontres</a></li>
+          <li><a href="la-librairie.html" aria-current="page">La librairie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="contenu">
+        <nav class="fil-ariane" aria-label="Fil d’Ariane">
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="la-librairie.html" aria-current="page">La librairie</a></li>
+          </ul>
+        </nav>
+
+        <div class="bloc">
+          <h1>La librairie</h1>
+          <p class="chapo">Marque-Page a ouvert en 2018 dans une ancienne mercerie du centre-ville. Trois libraires, 12 000 livres, et une conviction : une librairie est un lieu où l’on reste.</p>
+        </div>
+
+        <figure>
+          <div class="photo">
+            <video controls preload="metadata" width="640" height="360">
+              <source src="medias/rencontre.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption class="legende">Une rencontre d’autrice — 1 min 30, sous-titrée</figcaption>
+        </figure>
+
+        <section class="texte">
+          <h2>Notre histoire</h2>
+          <p>Quand la mercerie de Mme Goux a fermé, après cinquante ans, ses tiroirs en bois sont restés. Ils rangent aujourd’hui les livres de poche, et les enfants y cherchent encore des boutons oubliés.</p>
+          <p>Le café est arrivé deux ans plus tard, pour que les lecteurs puissent rester. Depuis, la librairie accueille plus de soixante rencontres par an et trois clubs de lecture, dont un réservé aux adolescents.</p>
+        </section>
+
+        <figure class="citation citation--encadree">
+          <p>« Un libraire, ce n’est pas quelqu’un qui vend des livres. C’est quelqu’un qui vous en fait lire un que vous n’auriez jamais ouvert. »</p>
+          <figcaption>— Lucie Ferrand, libraire et fondatrice</figcaption>
+        </figure>
+
+        <section class="bloc">
+          <h2>L’équipe</h2>
+          <ul class="equipe">
+            <li>
+              <p class="h3">Lucie Ferrand</p>
+              <p>Libraire, fondatrice</p>
+            </li>
+            <li>
+              <p class="h3">Malik Diop</p>
+              <p>Libraire, rayon polar et bande dessinée</p>
+            </li>
+            <li>
+              <p class="h3">Emma Grandjean</p>
+              <p>Libraire jeunesse</p>
+            </li>
+          </ul>
+        </section>
+
+        <section class="bloc">
+          <h2>Nos partenaires</h2>
+          <ul class="partenaires">
+            <li><img src="medias/partenaire-torrefaction.svg" alt="Torréfaction du Faubourg" width="150" height="72" loading="lazy"></li>
+            <li><img src="medias/partenaire-pont-levis.svg" alt="Éditions du Pont-Levis" width="150" height="72" loading="lazy"></li>
+            <li><img src="medias/partenaire-mots-hiver.svg" alt="Festival Les Mots de l’Hiver" width="150" height="72" loading="lazy"></li>
+            <li><img src="medias/partenaire-lambert.svg" alt="Imprimerie Lambert" width="150" height="72" loading="lazy"></li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <a class="logo" href="index.html">
+        <img src="medias/icons/logo-clair.svg" alt="" width="24" height="24">
+        Marque-Page
+      </a>
+      <div class="site-footer__adresse">
+        <p><strong>Librairie indépendante et café</strong></p>
+        <p>21 rue des Tilleuls, 25200 Montbéliard</p>
+        <p>du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
+      </div>
+      <ul class="site-footer__contact">
+        <li>
+          <img src="medias/icons/courriel-clair.svg" alt="Courriel :" width="20" height="20">
+          <a href="mailto:lire@librairie-marquepage.fr">lire@librairie-marquepage.fr</a>
+        </li>
+        <li>
+          <img src="medias/icons/telephone-clair.svg" alt="Téléphone :" width="20" height="20">
+          <a href="tel:+33353010088">03 53 01 00 88</a>
+        </li>
+      </ul>
+      <nav aria-label="Liens du pied de page">
+        <ul class="site-footer__liens">
+          <li><a href="rencontres.html">Les rencontres</a></li>
+          <li><a href="la-librairie.html">La librairie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+      <p class="site-footer__copyright"><small>© 2027 Marque-Page</small></p>
+    </footer>
+  </body>
+</html>
