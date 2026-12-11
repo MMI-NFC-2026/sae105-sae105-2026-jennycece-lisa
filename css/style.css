@@ -774,10 +774,14 @@ img[data-full-img] {
   box-shadow: var(--ombre-carte);
 }
 
-#lightbox img {
+#lightbox figure {
+  margin: 0;
+}
+
+#lightbox figure img {
   display: block;
   max-width: 85vw;
-  max-height: 80vh;
+  max-height: 70vh;
 }
 
 #lightbox::backdrop {

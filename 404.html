@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Les rencontres de l’hiver — Marque-Page</title>
-    <meta name="description" content="Rencontres d’auteurs, clubs de lecture et lectures pour les enfants : le programme de l’hiver de la librairie Marque-Page à Montbéliard.">
+    <title>Page introuvable — Marque-Page</title>
+    <meta name="description" content="Cette page n’existe pas sur le site de la librairie Marque-Page.">
 
     <link rel="icon" href="medias/icons/logo.svg" type="image/svg+xml">
     <link rel="preload" href="medias/fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/style.css">
-    <script type="module" src="js/script.js"></script>
+    <script type="module" src="src/js/script.js"></script>
   </head>
   <body>
     <header class="site-header">
@@ -34,7 +34,7 @@
         </div>
         <ul class="menu__liste">
           <li><a href="index.html">Accueil</a></li>
-          <li><a href="rencontres.html" aria-current="page">Les rencontres</a></li>
+          <li><a href="rencontres.html">Les rencontres</a></li>
           <li><a href="la-librairie.html">La librairie</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -42,126 +42,43 @@
     </header>
 
     <main>
-      <div class="contenu contenu--liste">
-        <nav class="fil-ariane" aria-label="Fil d’Ariane">
-          <ul>
-            <li><a href="index.html">Accueil</a></li>
-            <li><a href="rencontres.html" aria-current="page">Les rencontres</a></li>
-          </ul>
-        </nav>
-
-        <div class="bloc">
-          <h1>Les rencontres de l’hiver</h1>
-          <p class="chapo">Rencontres d’auteurs, clubs de lecture, lectures pour les enfants : le programme de l’hiver. Toutes les rencontres ont lieu dans la salle du fond, accessible en fauteuil.</p>
+      <div class="contenu">
+        <div class="bloc bloc--serre">
+          <p><strong class="etiquette">Erreur 404</strong></p>
+          <h1>Cette page n’est pas sur nos étagères.</h1>
+          <p class="chapo">La page que vous cherchez a changé d’adresse ou n’existe plus. Cherchez ce qu’il vous faut, ou repartez de l’accueil.</p>
         </div>
 
-        <form class="formulaire formulaire--encadre" action="rencontres.html" method="get" aria-label="Filtrer les rencontres">
-          <p class="formulaire__titre">Filtrer les rencontres</p>
-            <p class="champ">
-              <label for="type">Type</label>
-              <select id="type" name="type">
-                <option value="tous">Tous</option>
-                <option value="rencontre">Rencontre</option>
-                <option value="club">Club de lecture</option>
-                <option value="jeunesse">Lecture jeunesse</option>
-                <option value="atelier">Atelier</option>
-              </select>
-            </p>
-            <p class="champ">
-              <label for="mois">Mois</label>
-              <select id="mois" name="mois">
-                <option value="tous">Tous les mois</option>
-                <option value="janvier">Janvier 2027</option>
-                <option value="fevrier">Février 2027</option>
-              </select>
-            </p>
-            <p class="ligne">
-              <button class="btn" type="submit">Filtrer</button>
-            </p>
+        <form class="formulaire" action="https://duckduckgo.com/">
+          <p class="champ champ--recherche">
+            <label for="recherche">Rechercher sur le site</label>
+            <input id="recherche" name="q" type="search">
+          </p>
+          <p class="ligne">
+            <button class="btn" type="submit">
+              Rechercher
+              <img src="medias/icons/recherche-clair.svg" alt="" width="24" height="24">
+            </button>
+          </p>
         </form>
 
-        <p class="compteur">6 rendez-vous cet hiver</p>
+        <section class="bloc bloc--serre">
+          <h2 class="h3">Ou repartez d’ici</h2>
+          <ul class="liens-utiles">
+            <li><a href="rencontres.html">Les rencontres <img src="medias/icons/fleche.svg" alt="" width="24" height="24"></a></li>
+            <li><a href="la-librairie.html">La librairie <img src="medias/icons/fleche.svg" alt="" width="24" height="24"></a></li>
+            <li><a href="contact.html">Contact <img src="medias/icons/fleche.svg" alt="" width="24" height="24"></a></li>
+          </ul>
+        </section>
 
-        <ul class="cartes">
-          <li>
-            <article class="carte">
-              <div class="photo photo--large">
-                <img src="medias/item-1-rencontre-avec-helene-varenne.jpg" alt="Des piles de livres sur une table en bois, à côté d’un globe et d’un vieil appareil photo" width="640" height="427" loading="lazy">
-              </div>
-              <div class="carte__contenu">
-                <p><strong class="etiquette">Rencontre</strong></p>
-                <h2 class="carte__titre"><a href="rencontre-helene-varenne.html">Rencontre avec Hélène Varenne</a></h2>
-                <p class="info"><img src="medias/icons/calendrier.svg" alt="Date :" width="16" height="16"> Ven. 8 janv. · 19 h</p>
-                <p class="info"><img src="medias/icons/groupe.svg" alt="Places :" width="16" height="16"> Sur réservation · 40 places</p>
-              </div>
-            </article>
-          </li>
-          <li>
-            <article class="carte">
-              <div class="photo photo--large">
-                <img src="medias/item-2-club-de-lecture-premiers-romans.jpg" alt="Trois lectrices assises sur un canapé, qui lisent ensemble un livre en souriant" width="640" height="427" loading="lazy">
-              </div>
-              <div class="carte__contenu">
-                <p><strong class="etiquette">Club de lecture</strong></p>
-                <h2 class="carte__titre"><a href="club-premiers-romans.html">Club de lecture : premiers romans</a></h2>
-                <p class="info"><img src="medias/icons/calendrier.svg" alt="Date :" width="16" height="16"> Mar. 12 janv. · 18 h 30</p>
-                <p class="info"><img src="medias/icons/groupe.svg" alt="Places :" width="16" height="16"> Entrée libre · 15 places</p>
-              </div>
-            </article>
-          </li>
-          <li>
-            <article class="carte">
-              <div class="photo photo--large">
-                <img src="medias/item-3-contes-au-coin-du-feu.jpg" alt="Un enfant penché sur un livre ouvert, qui suit les lignes du doigt" width="640" height="425" loading="lazy">
-              </div>
-              <div class="carte__contenu">
-                <p><strong class="etiquette">Lecture jeunesse</strong></p>
-                <h2 class="carte__titre">Contes au coin du feu</h2>
-                <p class="info"><img src="medias/icons/calendrier.svg" alt="Date :" width="16" height="16"> Mer. 13 janv. · 15 h</p>
-                <p class="info"><img src="medias/icons/groupe.svg" alt="Public :" width="16" height="16"> Dès 4 ans · gratuit</p>
-              </div>
-            </article>
-          </li>
-          <li>
-            <article class="carte">
-              <div class="photo photo--large">
-                <img src="medias/item-4-rencontre-avec-samuel-kerbrat.jpg" alt="Une main qui écrit au stylo dans un carnet ouvert" width="640" height="427" loading="lazy">
-              </div>
-              <div class="carte__contenu">
-                <p><strong class="etiquette">Rencontre</strong></p>
-                <h2 class="carte__titre">Rencontre avec Samuel Kerbrat</h2>
-                <p class="info"><img src="medias/icons/calendrier.svg" alt="Date :" width="16" height="16"> Sam. 23 janv. · 17 h</p>
-                <p class="info"><img src="medias/icons/groupe.svg" alt="Places :" width="16" height="16"> Sur réservation · 40 places</p>
-              </div>
-            </article>
-          </li>
-          <li>
-            <article class="carte">
-              <div class="photo photo--large">
-                <img src="medias/item-5-club-de-lecture-polars.jpg" alt="Un livre fermé et une tasse de café noir posés sur une nappe" width="640" height="480" loading="lazy">
-              </div>
-              <div class="carte__contenu">
-                <p><strong class="etiquette">Club de lecture</strong></p>
-                <h2 class="carte__titre">Club de lecture : polars</h2>
-                <p class="info"><img src="medias/icons/calendrier.svg" alt="Date :" width="16" height="16"> Mar. 26 janv. · 18 h 30</p>
-                <p class="info"><img src="medias/icons/groupe.svg" alt="Places :" width="16" height="16"> Entrée libre · 15 places</p>
-              </div>
-            </article>
-          </li>
-          <li>
-            <article class="carte">
-              <div class="photo photo--large">
-                <img src="medias/item-6-atelier-d-ecriture.jpg" alt="Un carnet ouvert, un stylo et deux crayons sur un bureau en bois" width="640" height="427" loading="lazy">
-              </div>
-              <div class="carte__contenu">
-                <p><strong class="etiquette">Atelier</strong></p>
-                <h2 class="carte__titre">Atelier d’écriture : la nouvelle</h2>
-                <p class="info"><img src="medias/icons/calendrier.svg" alt="Date :" width="16" height="16"> Sam. 6 févr. · 10 h</p>
-                <p class="info"><img src="medias/icons/groupe.svg" alt="Places :" width="16" height="16"> Sur réservation · 10 places · 15 €</p>
-              </div>
-            </article>
-          </li>
-        </ul>
+        <p class="ligne">
+
+          <a class="btn btn--secondaire" href="index.html">
+            Retour à l’accueil
+            <img src="medias/icons/fleche.svg" alt="" width="24" height="24">
+          </a>
+
+        </p>
       </div>
     </main>
 

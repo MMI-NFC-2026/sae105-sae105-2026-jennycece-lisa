@@ -8,7 +8,7 @@
 
     <link rel="preload" href="medias/fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/style.css">
-    <script type="module" src="js/script.js"></script>
+    <script type="module" src="src/js/script.js"></script>
   </head>
   <body>
     <header class="site-header">
@@ -58,7 +58,7 @@
 
         <figure>
           <div class="photo">
-            <img src="medias/item-2-club-de-lecture-premiers-romans.jpg" alt="Trois lectrices assises sur un canapé, qui lisent ensemble un livre en souriant" width="640" height="427">
+          <img src="medias/item-2-club-de-lecture-premiers-romans.jpg" alt="Trois lectrices assises sur un canapé, qui lisent ensemble un livre en souriant" width="640" height="427" id="photo-1" data-full-img="medias/item-2-club-de-lecture-premiers-romans.jpg" data-legende="Le club se retrouve autour de la grande table du café." data-precedente="photo-3" data-suivante="photo-2">
           </div>
           <figcaption class="legende">Le club se retrouve autour de la grande table du café.</figcaption>
         </figure>
@@ -128,10 +128,10 @@
           <h2>En images</h2>
           <ul class="galerie">
             <li class="photo photo--carre">
-              <img src="medias/fiche-2-galerie-1.jpg" alt="Une lectrice de dos, assise près d’une fenêtre, qui lit un journal" width="320" height="213" loading="lazy" data-full-img="medias/fiche-2-galerie-1.jpg">
+              <img src="medias/fiche-2-galerie-1.jpg" alt="Une lectrice de dos, assise près d’une fenêtre, qui lit un journal" width="320" height="213" loading="lazy" data-full-img="medias/fiche-2-galerie-1.jpg" id="photo-2" data-legende="" data-precedente="photo-1" data-suivante="photo-3">
             </li>
             <li class="photo photo--carre">
-              <img src="medias/fiche-2-galerie-2.jpg" alt="Des étagères de livres colorés et le comptoir du café" width="320" height="570" loading="lazy" data-full-img="medias/fiche-2-galerie-2.jpg">
+             <img src="medias/fiche-2-galerie-2.jpg" alt="Des étagères de livres colorés et le comptoir du café" width="320" height="570" loading="lazy" data-full-img="medias/fiche-2-galerie-2.jpg" id="photo-3" data-legende="" data-precedente="photo-2" data-suivante="photo-1">
             </li>
           </ul>
         </section>
@@ -188,7 +188,21 @@
       <p class="site-footer__copyright"><small>© 2027 Marque-Page</small></p>
     </footer>
     <dialog id="lightbox" aria-label="Photo agrandie">
-      <img src="" alt="">
+      <figure>
+        <img src="" alt="">
+        <figcaption class="legende"></figcaption>
+      </figure>
+      <p class="carrousel__boutons">
+        <button class="bouton-icone" type="button" id="lightbox-precedent">
+          <img src="medias/icons/precedent.svg" alt="Photo précédente" width="24" height="24">
+        </button>
+        <button class="bouton-icone" type="button" data-fermer>
+          <img src="medias/icons/fermer.svg" alt="Fermer la photo" width="24" height="24" data-fermer>
+        </button>
+        <button class="bouton-icone" type="button" id="lightbox-suivant">
+          <img src="medias/icons/suivant.svg" alt="Photo suivante" width="24" height="24">
+        </button>
+      </p>
     </dialog>
   </body>
 </html>
